@@ -12,14 +12,14 @@ export function SelectedWork() {
           <h2 className="text-4xl md:text-5xl font-display font-bold uppercase tracking-tight">/Selected Work</h2>
         </div>
         <div className="flex items-center gap-6 mt-6 md:mt-0">
-          <div className="flex items-center gap-4 text-sm font-medium">
+          {/* <div className="flex items-center gap-4 text-sm font-medium">
             <button className="border-b border-foreground pb-1">All</button>
-          </div>
+          </div> */}
 
-          <Link to="/work" className="hidden md:flex items-center gap-2 px-5 py-2.5 rounded-full border border-border hover:bg-muted transition-colors text-sm font-medium">
+          {/* <Link to="/work" className="hidden md:flex items-center gap-2 px-5 py-2.5 rounded-full border border-border hover:bg-muted transition-colors text-sm font-medium">
             View All Work
             <ArrowUpRight className="w-4 h-4" />
-          </Link>
+          </Link> */}
         </div>
       </div>
 
