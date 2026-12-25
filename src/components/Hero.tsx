@@ -1,7 +1,7 @@
 import { type ReactNode } from "react";
 import { motion } from "motion/react";
 import { ArrowUpRight, FileUser, Instagram, Linkedin, Github } from "lucide-react";
-import HalftoneReveal from "./HalftoneReveal";
+import { FaceHoverReveal } from "./FaceHoverReveal";
 
 export function Hero() {
   return (
@@ -27,22 +27,22 @@ export function Hero() {
             <SocialButton icon={<Instagram className="w-3.5 h-3.5" />} label="Instagram" href="https://www.instagram.com/gk_rachit_27/" mobile />
           </motion.div>
 
-          {/* Cutout Image with Bottom Gradient Mask */}
+          {/* Interactive Three.js WebGL Face Reveal with Bottom Gradient Mask */}
           <motion.div
             initial={{ y: 20, opacity: 0 }}
             animate={{ y: 0, opacity: 1 }}
             transition={{ duration: 1, ease: [0.16, 1, 0.3, 1] }}
-            className="w-full h-full relative z-20 pointer-events-none"
-            style={{
-              maskImage: 'linear-gradient(to bottom, black 65%, transparent 100%)',
-              WebkitMaskImage: 'linear-gradient(to bottom, black 65%, transparent 100%)'
-            }}
+            className="w-full h-full relative z-20"
           >
-            <img
+            <FaceHoverReveal
               src="/images/rachit_cut.png"
               alt="Rachit Kale"
-              className="w-full h-full object-cover object-top grayscale"
-              referrerPolicy="no-referrer"
+              baseMode="color"
+              revealRadius={0.34}
+              grain={0.028}
+              bottomFade={true}
+              tilt3D={false}
+              className="w-full h-full"
             />
           </motion.div>
         </div>
@@ -119,34 +119,22 @@ export function Hero() {
         </div>
       </div>
 
-      {/* Absolute positioned image at the bottom center (Desktop Only) */}
+      {/* Absolute positioned interactive Three.js WebGL portrait at the bottom center (Desktop Only) */}
       <motion.div
         initial={{ y: 50, opacity: 0 }}
         animate={{ y: 0, opacity: 1 }}
         transition={{ duration: 1, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
         className="hidden md:block absolute bottom-0 left-1/2 -translate-x-1/2 w-80 h-[500px] md:w-[600px] md:h-[450px] z-20 cursor-crosshair overflow-hidden pointer-events-auto"
       >
-        {/* Base Grayscale Image */}
-        <img 
+        <FaceHoverReveal
           src="/images/rachit_cut.png" 
           alt="Rachit Kale" 
-          className="absolute inset-0 w-full h-full object-cover object-top grayscale"
-          referrerPolicy="no-referrer"
-        />
-
-        {/* Hover Halftone reveal */}
-        <div className="absolute inset-0 w-full h-full">
-          <HalftoneReveal
-            src="/images/rachit_cut.png"
-            trigger="hover"
-            mode="color"
-            inkColor="#0a0a0a"
-            paperColor="#fafafa"
-            dotSize={2}
-            dotDensity={90}
+          baseMode="color"
+          revealRadius={0.3}
+          grain={0.032}
+          tilt3D={true}
             className="w-full h-full"
           />
-        </div>
       </motion.div>
 
       {/* Background decorative text (Desktop Only Hidden configuration applied) */}
