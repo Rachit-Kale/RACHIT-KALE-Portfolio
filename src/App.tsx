@@ -14,6 +14,7 @@ import { Home } from "./pages/Home";
 import { AllWork } from "./pages/AllWork";
 import { ContactPage } from "./pages/ContactPage";
 import { ProjectPage } from "./pages/ProjectPage";
+import { NotFound } from "./pages/NotFound";
 import { CustomCursor } from "./components/CustomCursor";
 import GradualBlur from "./components/GradualBlur";
 
@@ -84,6 +85,7 @@ function AppContent() {
               <Route path="/work" element={<AllWork />} />
               <Route path="/contact" element={<ContactPage />} />
               <Route path="/project/:id" element={<ProjectPage />} />
+              <Route path="*" element={<NotFound />} />
             </Routes>
             <GradualBlur
               target="page"
