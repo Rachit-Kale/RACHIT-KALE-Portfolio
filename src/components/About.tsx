@@ -12,7 +12,6 @@ export function About() {
             <div className="px-6 md:px-12 max-w-5xl mx-auto relative z-10">
                 <div className="flex flex-col md:flex-row md:items-end justify-between mb-20 border-b border-white/10 pb-8">
                     <h2 className="text-4xl md:text-5xl font-display font-bold uppercase tracking-tight">/ABOUT ME</h2>
-                    <p className="text-white/50 mt-4 md:mt-0 text-lg">Crafting Digital Experiences</p>
                 </div>
 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-16 md:gap-24 items-center">
@@ -29,7 +28,7 @@ export function About() {
                             With a background in both design and engineering, I bridge the gap between form and function. I believe that great design is not just about how something looks, but how it works. My goal is to create intuitive, accessible, and memorable experiences that leave a lasting impact.
                         </p>
 
-                        <a href="/#contact" className="inline-flex items-center gap-2 bg-white text-black px-6 py-3 rounded-full text-sm font-bold hover:bg-white/90 transition-all hover:scale-105 shadow-lg">
+                        <a href="/contact" className="inline-flex items-center gap-2 bg-white text-black px-6 py-3 rounded-full text-sm font-bold hover:bg-white/90 transition-all hover:scale-105 shadow-lg">
                             Let's Talk
                             <ArrowUpRight className="w-4 h-4" />
                         </a>
