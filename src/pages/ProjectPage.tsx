@@ -3,21 +3,36 @@ import { ArrowLeft, ArrowUpRight, Github } from "lucide-react";
 import { motion } from "motion/react";
 import { projects } from "../data";
 import { Navbar } from "../components/Navbar";
+import { NotFound } from "./NotFound";
 
 export function ProjectPage() {
     const { id } = useParams();
     const project = projects.find((p) => p.id === Number(id));
 
     if (!project) {
-        return (
-            <div className="min-h-screen bg-background text-foreground flex flex-col items-center justify-center">
-                <h1 className="text-4xl font-bold mb-4">Project Not Found</h1>
-                <Link to="/#work" className="text-muted-foreground hover:text-foreground inline-flex items-center gap-2">
-                    <ArrowLeft className="w-4 h-4" /> Back to Home
-                </Link>
-            </div>
-        );
+        return <NotFound notFoundType="project" />;
     }
+
+    const liveLink = project.liveLink?.trim() || "";
+    const internalLivePath = (() => {
+        if (!liveLink) {
+            return `/demo-offline?type=demo&project=${encodeURIComponent(project.title)}&id=${project.id}`;
+        }
+        if (liveLink.startsWith("/") && !liveLink.startsWith("//")) {
+            return liveLink;
+        }
+        if (typeof window !== "undefined") {
+            try {
+                const url = new URL(liveLink);
+                if (url.origin === window.location.origin) {
+                    return `${url.pathname}${url.search}${url.hash}`;
+                }
+            } catch {
+                return null;
+            }
+        }
+        return null;
+    })();
 
     return (
         <>
@@ -64,11 +79,17 @@ export function ProjectPage() {
                             </div>
 
                             <div className="flex flex-wrap gap-4">
-                                {project.liveLink && (
+                                {internalLivePath ? (
+                                    <Link
+                                        to={internalLivePath}
+                                        className="inline-flex items-center gap-2 bg-foreground text-background px-8 py-4 rounded-full text-sm font-bold hover:bg-foreground/90 transition-all hover:scale-105 shadow-lg"
+                                    >
+                                        View Live Project
+                                        <ArrowUpRight className="w-4 h-4" />
+                                    </Link>
+                                ) : (
                                     <a
-                                        href={project.liveLink}
-                                        target="_blank"
-                                        rel="noopener noreferrer"
+                                        href={liveLink}
                                         className="inline-flex items-center gap-2 bg-foreground text-background px-8 py-4 rounded-full text-sm font-bold hover:bg-foreground/90 transition-all hover:scale-105 shadow-lg"
                                     >
                                         View Live Project

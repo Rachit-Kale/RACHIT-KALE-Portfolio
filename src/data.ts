@@ -8,7 +8,7 @@ export const projects = [
     tags: ["Real Project"],
     description: "A serene, calming landing page designed for a mental health and wellness application. Focuses on accessibility, soft colors, and clear calls to action to encourage users to seek help or explore wellness resources.",
     technologies: ["React", "Tailwind CSS", "Framer Motion", "Vite"],
-    liveLink: "https://github.com/Rachit-Kale",
+    liveLink: "",
     githubLink: "https://github.com/Rachit-Kale",
   },
   {
@@ -20,7 +20,7 @@ export const projects = [
     tags: ["Real Project"],
     description: "An elegant and premium e-commerce landing page for a luxury fragrance brand. Features smooth scroll animations, high-resolution imagery, and a refined typography scale to communicate exclusivity and quality.",
     technologies: ["Next.js", "Tailwind CSS", "GSAP", "Shopify API"],
-    liveLink: "https://github.com/Rachit-Kale",
+    liveLink: "",
     githubLink: "https://github.com/Rachit-Kale",
   },
   {
@@ -32,7 +32,7 @@ export const projects = [
     tags: ["Exploration"],
     description: "A clean, data-dense dashboard concept designed to make crypto investing feel approachable and secure. Incorporates real-time charts, portfolio summaries, and simple trade execution flows without overwhelming the user.",
     technologies: ["React", "Recharts", "Tailwind CSS", "TypeScript"],
-    liveLink: "https://github.com/Rachit-Kale",
+    liveLink: "",
     githubLink: "https://github.com/Rachit-Kale",
   },
   {
@@ -44,7 +44,7 @@ export const projects = [
     tags: ["Real Project"],
     description: "An AI-powered personal finance tracker that auto-categorizes transactions, predicts monthly spending, and offers intelligent budget recommendations. Designed with a mobile-first approach for daily quick logging.",
     technologies: ["React Native", "Expo", "Node.js", "OpenAI API"],
-    liveLink: "https://github.com/Rachit-Kale",
+    liveLink: "",
     githubLink: "https://github.com/Rachit-Kale",
   }
 ];
