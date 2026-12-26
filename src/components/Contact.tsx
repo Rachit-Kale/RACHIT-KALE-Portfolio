@@ -29,10 +29,10 @@ export function Contact() {
           transition={{ duration: 0.8 }}
           className="flex flex-col items-center w-full flex-1 justify-center py-12"
         >
-          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 backdrop-blur-md border border-white/20 mb-8 shadow-sm">
+          {/* <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 backdrop-blur-md border border-white/20 mb-8 shadow-sm">
             <div className="w-2 h-2 rounded-full bg-green-400" />
             <span className="text-sm font-medium text-white">Available for New Project</span>
-          </div>
+          </div> */}
           
           <h2 className="text-5xl md:text-7xl font-display font-bold uppercase tracking-tighter mb-6 text-white">
             HAVE A PROJECT IN MIND?
