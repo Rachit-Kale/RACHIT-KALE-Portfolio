@@ -73,7 +73,7 @@ export const services = [
 export const experiences = [
   {
     id: 1,
-    company: "Synoris",
+    company: "Synoris Information Systems Pvt Ltd.",
     role: "Software Development Intern",
     date: "Jun 2026 - Aug 2026",
     image: "https://media.licdn.com/dms/image/v2/D4D0BAQFMtwM-VbletA/company-logo_400_400/company-logo_400_400/0/1722432545031/synoris_information_systems_pvt_ltd_logo?e=2147483647&v=beta&t=ee480Om2-Zmm5xmsCzW8FOS9TBEzHLATTqAdmGFUrPU&auto=format&fit=crop"
